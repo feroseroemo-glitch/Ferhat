@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organizasyon Sayfası</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f7f7f7;
+      color: #333;
+    }
+    header {
+      background: #0077b6;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #023e8a;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Organizasyon Adı</h1>
+    <p>Etkinlikleriniz için profesyonel çözümler</p>
+  </header>
+
+  <nav>
+    <a href="#hakkimizda">Hakkımızda</a>
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+
+  <section id="hakkimizda">
+    <div class="card">
+      <h2>Hakkımızda</h2>
+      <p>Organizasyon firmamız; düğün, konser, kurumsal etkinlik ve özel davetler için profesyonel hizmet sunar.</p>
+    </div>
+  </section>
+
+  <section id="hizmetler">
+    <div class="card">
+      <h2>Hizmetlerimiz</h2>
+      <ul>
+        <li>Düğün Organizasyonu</li>
+        <li>Konser ve Festival Yönetimi</li>
+        <li>Kurumsal Etkinlikler</li>
+        <li>Özel Davet ve Kutlamalar</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <div class="card">
+      <h2>İletişim</h2>
+      <p>Email: info@organizasyon.com</p>
+      <p>Telefon: +90 555 123 45 67</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Organizasyon Firması | Tüm hakları saklıdır.</p>
+  </footer>
+</body>
+</html>
